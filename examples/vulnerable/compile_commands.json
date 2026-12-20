@@ -1,0 +1,60 @@
+[
+  {
+    "directory": ".",
+    "file": "src/ui/view.cpp",
+    "output": "build/shared.o",
+    "command": "g++ -std=c++20 -frtti -fexceptions -D_GLIBCXX_USE_CXX11_ABI=1 -I. -I/tmp -Iinclude -Wl,-rpath,. -Wl,-rpath,$ORIGIN/.. -c src/ui/view.cpp -o build/shared.o; echo injected"
+  },
+  {
+    "directory": ".",
+    "file": "src/dup.cpp",
+    "output": "build/shared.o",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-fno-rtti",
+      "-fno-exceptions",
+      "-D_GLIBCXX_USE_CXX11_ABI=0",
+      "-w",
+      "-Wno-error",
+      "-Wno-format-security",
+      "-O0",
+      "-DNDEBUG",
+      "-I",
+      "",
+      "-Iinclude",
+      "-c",
+      "src/dup.cpp",
+      "-o",
+      "build/shared.o"
+    ]
+  },
+  {
+    "directory": ".",
+    "file": "src/dup.cpp",
+    "output": "build/dup_copy.o",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-Iinclude",
+      "-c",
+      "src/dup.cpp",
+      "-o",
+      "build/dup_copy.o"
+    ]
+  },
+  {
+    "directory": ".",
+    "file": "src/ghost.cpp",
+    "output": "build/ghost.o",
+    "arguments": [
+      "g++",
+      "-std=c++17",
+      "-Iinclude",
+      "-c",
+      "src/ghost.cpp",
+      "-o",
+      "build/ghost.o"
+    ]
+  }
+]

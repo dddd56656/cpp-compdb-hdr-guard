@@ -1,0 +1,52 @@
+[
+  {
+    "directory": ".",
+    "file": "src/app.cpp",
+    "output": "build/app.o",
+    "arguments": [
+      "g++",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-O2",
+      "-DNDEBUG",
+      "-frtti",
+      "-fexceptions",
+      "-fstack-protector-strong",
+      "-D_FORTIFY_SOURCE=2",
+      "-fPIE",
+      "-Iinclude",
+      "-c",
+      "src/app.cpp",
+      "-o",
+      "build/app.o"
+    ]
+  },
+  {
+    "directory": ".",
+    "file": "src/math.cpp",
+    "output": "build/math.o",
+    "arguments": [
+      "g++",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-O2",
+      "-DNDEBUG",
+      "-frtti",
+      "-fexceptions",
+      "-fstack-protector-strong",
+      "-D_FORTIFY_SOURCE=2",
+      "-fPIE",
+      "-Iinclude",
+      "-c",
+      "src/math.cpp",
+      "-o",
+      "build/math.o"
+    ]
+  }
+]

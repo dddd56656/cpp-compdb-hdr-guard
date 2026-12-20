@@ -1,0 +1,15 @@
+{
+  "max_transitive_includes": 20,
+  "max_include_depth": 8,
+  "require_hardening": true,
+  "allow_missing_sources": false,
+  "forbidden_edges": [
+    {
+      "from": "src/ui/",
+      "to": "include/db/",
+      "reason": "UI layer must not directly include database internals"
+    }
+  ],
+  "disabled_rules": [],
+  "extra_untrusted_paths": []
+}

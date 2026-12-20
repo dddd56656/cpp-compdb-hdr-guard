@@ -1,0 +1,3 @@
+struct UnguardedHeader {
+  int value;
+};
